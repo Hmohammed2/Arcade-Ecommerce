@@ -16,6 +16,8 @@ const nextConfig = {
   },
 
   images: {
+    maximumDiskCacheSize: 500 * 1024 * 1024,
+    minimumCacheTTL: 86400,
     domains: ["arcadesticklabs.co.uk"],
     formats: ["image/avif", "image/webp"],
     remotePatterns: [
