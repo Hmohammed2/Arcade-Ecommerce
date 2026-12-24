@@ -86,13 +86,13 @@ export default function OrderHistoryPageClient() {
           const isExpanded = expandedOrder === order.id;
 
           // 💸 DISCOUNT LOGIC
-          const deliveryFee = Number(order.delivery_fee) || 0;
+          const deliveryFee = Number(order.shipping_cost) || 0;
           const itemsSubtotal = order.items.reduce(
             (sum: number, item: OrderItem) => {
               const price = Number(item.price) || 0;
               return sum + price * item.quantity;
             },
-            0
+            0,
           );
 
           const totalPrice = Number(order.total_price) || 0;
