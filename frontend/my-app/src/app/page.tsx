@@ -9,6 +9,8 @@ import { Hero } from "@/components/hero";
 import { Testimonials } from "@/components/Testimonials";
 import About from "@/components/AboutSection";
 import BrandVideo from "@/components/BrandVideo";
+import DispatchGallery from "@/components/Dispatch";
+import Snow from "@/components/snow";
 
 const SITE_URL = "https://arcadesticklabs.co.uk";
 
@@ -57,6 +59,7 @@ export default async function LandingPage() {
 
   return (
     <>
+      <Snow />
       <Script
         id="homepage-jsonld"
         type="application/ld+json"
@@ -102,15 +105,13 @@ export default async function LandingPage() {
         <main className="flex-grow">
           {/* HERO SECTION */}
           <Hero />
-
           {/* TESTIMONIAL BRIDGE SECTION */}
           <Testimonials />
-
+          {/* DISPATCH GALLERY SECTION */}
+          <DispatchGallery />
           {/* FEATURED PRODUCTS */}
           <ProductCarousel featuredProducts={featuredProducts} />
-
           <BrandVideo />
-
           {/* About Us */}
           <About />
         </main>

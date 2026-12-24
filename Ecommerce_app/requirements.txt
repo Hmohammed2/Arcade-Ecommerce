@@ -29,4 +29,5 @@ gunicorn==22.0.0
 # Background jobs / automation
 celery==5.4.0
 redis==5.0.4
+kombu==5.3.7
 
